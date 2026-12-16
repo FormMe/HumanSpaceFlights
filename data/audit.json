@@ -2,9 +2,9 @@
  "suspicious_records": {},
  "crew_without_record": {},
  "missing_field_counts": {
-  "Alma Mater": 32,
+  "Alma Mater": 33,
   "Birth Place": 1,
-  "Year": 60
+  "Year": 61
  },
  "astronauts_with_gaps": {
   "Aidyn Aimbetov": [
@@ -170,6 +170,10 @@
   "Mohammed Faris": [
    "Alma Mater"
   ],
+  "Muhammad Zeeshan Ali": [
+   "Year",
+   "Alma Mater"
+  ],
   "Nikolay Chub": [
    "Alma Mater"
   ],
@@ -290,8 +294,6 @@
  ],
  "missions_without_patch": [
   "Boeing Crew Flight Test",
-  "STS-31 (Discovery)",
-  "STS-43 (Atlantis)",
   "Shenzhou 10",
   "Shenzhou 11",
   "Shenzhou 12",
@@ -305,6 +307,7 @@
   "Shenzhou 20",
   "Shenzhou 21",
   "Shenzhou 23",
+  "Shenzhou 24",
   "Shenzhou 5",
   "Shenzhou 6",
   "Shenzhou 7",
@@ -403,12 +406,10 @@
   "Jannicke Mikkelsen",
   "Rabea Rogge",
   "Roger B. Chaffee",
-  "Shannon Walker",
-  "Sheikh Muszaphar Shukor",
   "Vladimir Vasyutin"
  ],
  "sources": {
-  "Wikidata/Wikipedia": 194,
+  "Wikidata/Wikipedia": 196,
   "legacy": 19,
   "legacy + Wikidata/Wikipedia": 459
  },

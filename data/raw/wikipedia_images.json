@@ -279,10 +279,6 @@
   "file": "Arnaldo_Tamayo_Berlin_2018_-_2.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Arnaldo_Tamayo_Berlin_2018_-_2.jpg/960px-Arnaldo_Tamayo_Berlin_2018_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
- "Arnaud Prost": {
-  "file": "Arnaud_Prost_(2026).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Arnaud_Prost_%282026%29.jpg/960px-Arnaud_Prost_%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
- },
  "Artemis II": {
   "file": "Earthset_(art002e009288).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Earthset_%28art002e009288%29.jpg/960px-Earthset_%28art002e009288%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -291,17 +287,9 @@
   "file": "Artemis_III_ESM3_Engine_Nozzle_Install_Completion_(KSC-20260217-PH-JBS01_0002).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Artemis_III_ESM3_Engine_Nozzle_Install_Completion_%28KSC-20260217-PH-JBS01_0002%29.jpg/960px-Artemis_III_ESM3_Engine_Nozzle_Install_Completion_%28KSC-20260217-PH-JBS01_0002%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
- "Artemis VI": {
-  "file": "Artemis_program_(solid_contrast_with_wordmark).svg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Artemis_program_%28solid_contrast_with_wordmark%29.svg/960px-Artemis_program_%28solid_contrast_with_wordmark%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
- },
  "Artemis VII": {
-  "file": "Artemis_program_(solid_contrast_with_wordmark).svg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Artemis_program_%28solid_contrast_with_wordmark%29.svg/960px-Artemis_program_%28solid_contrast_with_wordmark%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
- },
- "Artemis program": {
-  "file": "Artemis_program_(solid_contrast_with_wordmark).svg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Artemis_program_%28solid_contrast_with_wordmark%29.svg/960px-Artemis_program_%28solid_contrast_with_wordmark%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "file": "Draper_Laboratory,_Cambridge,_Massachusetts.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Draper_Laboratory%2C_Cambridge%2C_Massachusetts.jpg/960px-Draper_Laboratory%2C_Cambridge%2C_Massachusetts.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Axiom Mission 1": {
   "file": "SpaceX_Axiom_1_docking_(cropped).jpg",
@@ -698,6 +686,10 @@
  "Douglas H. Wheelock": {
   "file": "Wheelock_Douglas.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Wheelock_Douglas.jpg/960px-Wheelock_Douglas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
+ "Draper Laboratory": {
+  "file": "Draper_Laboratory,_Cambridge,_Massachusetts.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Draper_Laboratory%2C_Cambridge%2C_Massachusetts.jpg/960px-Draper_Laboratory%2C_Cambridge%2C_Massachusetts.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Duane G. Carey": {
   "file": "Duane_G._Carey_(27990761026).jpg",
@@ -1311,6 +1303,10 @@
   "file": "John_Lounge.jpg",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/John_Lounge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
+ "John McFall (athlete)": {
+  "file": "ESA_astronaut_announcement_Class_of_2022_(52519696304)_(cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ESA_astronaut_announcement_Class_of_2022_%2852519696304%29_%28cropped%29.jpg/960px-ESA_astronaut_announcement_Class_of_2022_%2852519696304%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "John Oliver Creighton": {
   "file": "Creighton.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Creighton.jpg/960px-Creighton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1420,8 +1416,8 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Kathryn_P._Hire.jpg/960px-Kathryn_P._Hire.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Katy Perry": {
-  "file": "Katy_Perry_2026_Tribeca_Film_Festival_(cropped_1).jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg/960px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "file": "Katy_Perry_2026_Tribeca_Film_Festival_(cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg/960px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Kayla Barron": {
   "file": "SpaceX_Crew-3_Mission_Specialist_Kayla_Barron_(cropped).jpg",
@@ -1627,6 +1623,10 @@
   "file": "Marc_Garneau_-_2018_(42748534304)_(cropped).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Marc_Garneau_-_2018_%2842748534304%29_%28cropped%29.jpg/960px-Marc_Garneau_-_2018_%2842748534304%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
+ "Marcos Berríos": {
+  "file": "Marcos_Berrios.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Marcos_Berrios.jpg/960px-Marcos_Berrios.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "Marcos Pontes": {
   "file": "Senadores_da_57ª_Legislatura_(52689302869)_(cropped).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Senadores_da_57%C2%AA_Legislatura_%2852689302869%29_%28cropped%29.jpg/960px-Senadores_da_57%C2%AA_Legislatura_%2852689302869%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1702,6 +1702,10 @@
  "Maurizio Cheli": {
   "file": "Maurizio_Cheli.jpg",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Maurizio_Cheli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "Meganne Christian": {
+  "file": "Meganne_Christian_2025.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Meganne_Christian_2025.jpg/960px-Meganne_Christian_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Mercury-Atlas 10": {
   "file": "20180328_Freedom_7-II_capsule_Udvar-Hazy.jpg",
@@ -1855,6 +1859,10 @@
   "file": "Soyuz_TM-26_patch.png",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Soyuz_TM-26_patch.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
+ "Mir EO-3": {
+  "file": "Mir_1987_configuration_drawing.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mir_1987_configuration_drawing.png/960px-Mir_1987_configuration_drawing.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "Mir EO-4": {
   "file": "Mir_EO-4_patch.png",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/63/Mir_EO-4_patch.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
@@ -1875,9 +1883,17 @@
   "file": "Soyuz_TM-5_mission_patch.svg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Soyuz_TM-5_mission_patch.svg/960px-Soyuz_TM-5_mission_patch.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
+ "Mir&nbsp;EO-3": {
+  "file": "Mir_1987_configuration_drawing.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mir_1987_configuration_drawing.png/960px-Mir_1987_configuration_drawing.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "Mirosław Hermaszewski": {
   "file": "Miroslaw_H.jpg",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Miroslaw_H.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "Muhammad Zeeshan Ali": {
+  "file": "Muhammad_Zeeshan_Ali_20261124.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Muhammad_Zeeshan_Ali_20261124.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  "Muhammed Faris": {
   "file": "Muhammed_Ahmed_Faris.jpg",
@@ -1915,7 +1931,7 @@
   "file": "Nicholas_Patrick_2009.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nicholas_Patrick_2009.jpg/960px-Nicholas_Patrick_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
- "Nichole Ayers": {
+ "Nichole Stilwell": {
   "file": "NASA_Astronaut_Nichole_Ayers_(jsc2024e013680_alt).jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/NASA_Astronaut_Nichole_Ayers_%28jsc2024e013680_alt%29.jpg/960px-NASA_Astronaut_Nichole_Ayers_%28jsc2024e013680_alt%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
@@ -2258,6 +2274,10 @@
  "Ronald Parise": {
   "file": "Ronald_Parise.jpg",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ronald_Parise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
+ "Rosemary Coogan": {
+  "file": "ESA_astronaut_announcement_Class_of_2022_(52519695164)_(cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/ESA_astronaut_announcement_Class_of_2022_%2852519695164%29_%28cropped%29.jpg/960px-ESA_astronaut_announcement_Class_of_2022_%2852519695164%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Roy D. Bridges Jr.": {
   "file": "Roy_Bridges.jpg",
@@ -3019,6 +3039,10 @@
   "file": "Shenzhou_23_rollout_04.png",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Shenzhou_23_rollout_04.png/960px-Shenzhou_23_rollout_04.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
+ "Shenzhou 24": {
+  "file": "Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success,_Two_Astronaut_Crews_Meet_in_Space.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success%2C_Two_Astronaut_Crews_Meet_in_Space.png/960px-Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success%2C_Two_Astronaut_Crews_Meet_in_Space.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+ },
  "Shenzhou 5": {
   "file": "中国空间站建造“1+1=1”2.png",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E4%B8%AD%E5%9B%BD%E7%A9%BA%E9%97%B4%E7%AB%99%E5%BB%BA%E9%80%A0%E2%80%9C1%2B1%3D1%E2%80%9D2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
@@ -3056,8 +3080,8 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sigmund_Jahn_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  "Sirisha Bandla": {
-  "file": "US_-_FAA_Astronaut_Wings_version_2.png",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/US_-_FAA_Astronaut_Wings_version_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  "file": "Sirisha_Bandla_in_2023_01.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sirisha_Bandla_in_2023_01.jpg/960px-Sirisha_Bandla_in_2023_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Skylab": {
   "file": "Skylab_(SL-4).jpg",
@@ -4223,6 +4247,10 @@
   "file": "Wu_Fei.png",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Wu_Fei.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
+ "Wu Yi (taikonaut)": {
+  "file": "Wu_Yi_(taikonaut)_videoframe_94635-cropped.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wu_Yi_%28taikonaut%29_videoframe_94635-cropped.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+ },
  "Wubbo Ockels": {
   "file": "Wubbo_Ockels_-_Astronaut_Portrait.jpg",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wubbo_Ockels_-_Astronaut_Portrait.jpg/960px-Wubbo_Ockels_-_Astronaut_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -4268,8 +4296,8 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Yozo_Hirano_%28cropped%29.jpg/960px-Yozo_Hirano_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Yulia Peresild": {
-  "file": "Юлия_Пересильд.jpg",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%D0%AE%D0%BB%D0%B8%D1%8F_%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4.jpg/960px-%D0%AE%D0%BB%D0%B8%D1%8F_%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  "file": "Юлия_Пересильд_(cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%D0%AE%D0%BB%D0%B8%D1%8F_%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4_%28cropped%29.jpg/960px-%D0%AE%D0%BB%D0%B8%D1%8F_%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D1%8C%D0%B4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
  },
  "Yuri Baturin": {
   "file": "Yuri_Baturin_2001.jpg",

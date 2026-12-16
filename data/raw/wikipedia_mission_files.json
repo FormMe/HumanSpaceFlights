@@ -11,7 +11,7 @@
  },
  "Apollo 11": {
   "crew_photo": "apollo 11.jpg",
-  "image": "A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+  "image": "A Man on the Moon, AS11-40-5903 (cropped).jpg",
   "insignia": "Apollo 11 insignia.png"
  },
  "Apollo 12": {
@@ -91,7 +91,7 @@
  },
  "Artemis VII": {
   "crew_photo": null,
-  "image": "Artemis program (solid contrast with wordmark).svg",
+  "image": "Draper Laboratory, Cambridge, Massachusetts.jpg",
   "insignia": null
  },
  "Axiom Mission 1": {
@@ -1164,6 +1164,11 @@
   "image": "Shenzhou 23 rollout 04.png",
   "insignia": "Shenzhou 23 mission insignia.png"
  },
+ "Shenzhou 24": {
+  "crew_photo": null,
+  "image": "Shenzhou-24 Manned Spacecraft Launch a Complete Success, Two Astronaut Crews Meet in Space.png",
+  "insignia": "Shenzhou 24 mission insignia.png"
+ },
  "Shenzhou 5": {
   "crew_photo": "Yang Liwei(cropped).jpg",
   "image": "中国空间站建造“1+1=1”2.png",
@@ -1541,6 +1546,11 @@
  },
  "Soyuz MS-30": {
   "crew_photo": "Expedition 75 Soyuz Rollout (NHQ202607110048).jpg",
+  "image": null,
+  "insignia": null
+ },
+ "Soyuz MS-31": {
+  "crew_photo": null,
   "image": null,
   "insignia": null
  },
