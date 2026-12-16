@@ -137,7 +137,7 @@ class SelectionList{
 		    	var e = d3.event;
 		    	if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.click(); }
 		    })
-		    .on('mouseover', function (d) {
+		    .on('mouseenter', function (d) {
 		    	// the photo is on its way before the click, if the pointer rests on the row
 		    	clearTimeout(self.dwell);
 		    	self.dwell = setTimeout(() => Photos.prefetch(photoKeys(d, isMissions)), 150);
@@ -145,7 +145,7 @@ class SelectionList{
 		    	draw(d);
 		    })
 		    .on('touchstart', function (d) { Photos.prefetch(photoKeys(d, isMissions)); }, { passive: true })
-		    .on('mouseout', function (d) {
+		    .on('mouseleave', function (d) {
 		    	clearTimeout(self.dwell);
 		    	d.highlighted = false;
 		    	renderList(data, isMissions);
@@ -154,6 +154,7 @@ class SelectionList{
 		var empty = root.selectAll(".lt-empty").data(rows.length ? [] : [0]);
 		empty.exit().remove();
 		empty.enter().append("p").attr("class", "lt-empty")
+			.merge(empty)
 			.text("No " + (isMissions ? "missions" : "astronauts") + " match these filters.");
 		// keep the header first
 		root.node().insertBefore(head.node(), root.node().firstChild);
