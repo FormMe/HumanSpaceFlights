@@ -378,6 +378,30 @@ def extract_infobox(wikitext):
     return wikitext[m.start():]
 
 
+def requested_titles(data, batch):
+    """Page title -> the requested titles it answers. Several titles can lead
+    to one page ('Vostok 3' and 'Vostok 4' both redirect to 'Vostok 3 and 4'):
+    each gets the page, not only the last one. Only titles of the batch are
+    returned, never an in-between or target title nobody asked for."""
+    alias, asked = {}, set(batch)
+    for kind in ("normalized", "redirects"):
+        for r in data.get(kind, []):
+            alias.setdefault(r["to"], []).append(r["from"])
+
+    def titles(title):
+        out, todo, seen = [], [title], set()
+        while todo:
+            t = todo.pop()
+            if t in seen:
+                continue
+            seen.add(t)
+            if t in asked:
+                out.append(t)
+            todo += alias.get(t, [])
+        return sorted(out) or [title]      # as before, should the API not say
+    return titles
+
+
 def fetch_infoboxes(titles):
     log("Wikipedia: infoboxes of %d articles" % len(titles))
     result = {}
@@ -386,20 +410,14 @@ def fetch_infoboxes(titles):
             "prop": "revisions", "rvprop": "content", "rvslots": "main",
             "redirects": 1, "titles": "|".join(batch),
         })
-        alias = {}
-        for kind in ("normalized", "redirects"):
-            for r in data.get(kind, []):
-                alias[r["to"]] = r["from"]
+        asked = requested_titles(data, batch)
         for page in data.get("pages", []):
             revs = page.get("revisions")
             if not revs:
                 continue
             text = revs[0]["slots"]["main"]["content"]
-            title = page["title"]
-            original = title
-            while original in alias:
-                original = alias[original]
-            result[original] = extract_infobox(text)
+            for title in asked(page["title"]):
+                result[title] = extract_infobox(text)
         time.sleep(1)
     return result
 
@@ -562,16 +580,11 @@ def fetch_extracts(titles, sentences=3):
             "prop": "extracts", "exintro": 1, "explaintext": 1, "exsentences": sentences,
             "exlimit": "max", "redirects": 1, "titles": "|".join(batch),
         })
-        alias = {}
-        for kind in ("normalized", "redirects"):
-            for r in data.get(kind, []):
-                alias[r["to"]] = r["from"]
+        asked = requested_titles(data, batch)
         for page in data.get("pages", []):
-            title = page["title"]
-            while title in alias:
-                title = alias[title]
             if page.get("extract"):
-                result[title] = page["extract"]
+                for title in asked(page["title"]):
+                    result[title] = page["extract"]
         time.sleep(1)
     return result
 
