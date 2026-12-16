@@ -102,7 +102,9 @@ function filter() {
 function complete_graph() {
     info.remove();
     var G = { 'links': [], 'nodes': [] };
-    var create = isMissionMode() ? create_mis_graph : create_astr_graph;
+    // the rows of the list, of the list's own kind (after a mode switch the
+    // list follows a moment later)
+    var create = selectionList.isMissions ? create_mis_graph : create_astr_graph;
     selectionList.data.forEach(function (row) {
         G = merge_graph(G, create(row));
     });

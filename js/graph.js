@@ -359,15 +359,11 @@ class Graph{
 		if (d.type == 'astronaut' && d.value.stub) return;
 		if (d.type == "mission"){
 			this.info.update(d.value, true);
-			this.update(create_mis_graph(d.value));
-			if (isMissionMode())
-				renderList();
+			this.update(create_mis_graph(d.value));   // info.update redrew the plot lines
 		}
 		else if (d.type == "astronaut"){
 			this.info.update(d.value, false);
 			this.update(create_astr_graph(d.value));
-			if (!isMissionMode())
-				renderList();
 		}
 	}
 }

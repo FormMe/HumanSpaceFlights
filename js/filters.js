@@ -118,7 +118,8 @@ var Filters = (function () {
 		var h = (location.hash || "").replace(/^#/, "");
 		if (!h) return;
 		h.split("&").forEach(function (kv) {
-			var i = kv.indexOf("="), k = i < 0 ? kv : kv.slice(0, i), v = i < 0 ? "" : decodeURIComponent(kv.slice(i + 1));
+			var i = kv.indexOf("="), k = i < 0 ? kv : kv.slice(0, i), v = i < 0 ? "" : kv.slice(i + 1);
+			try { v = decodeURIComponent(v); } catch (e) { return; }      // a broken link must not break the page
 			var list = v ? v.split(",") : [];
 			if (k === "y") { var a = v.split("-").map(Number); if (a[0] >= MIN && a[1] >= a[0]) { S.y0 = a[0]; S.y1 = Math.min(a[1], MAX); } }
 			else if (k === "c") list.forEach(c => { if (Countries.indexOf(c) >= 0) S.countries.add(c); });
@@ -380,7 +381,10 @@ var Filters = (function () {
 			apply();
 			return;
 		}
-		if (id.indexOf("d:") === 0) toggle(S.dest, id.slice(2));
+		if (id.indexOf("d:") === 0) {
+			toggle(S.dest, id.slice(2));
+			if (S.dest.has("station")) S.stations.clear();     // all of them: no single ones left behind
+		}
 		else if (id.indexOf("s:") === 0) {
 			var s = id.slice(2);
 			if (S.dest.has("station")) { S.dest.delete("station"); STATIONS.forEach(x => { if (x !== s) S.stations.add(x); }); }
@@ -477,6 +481,7 @@ var Filters = (function () {
 		return out.slice(0, 8);
 	}
 	function renderResults() {
+		if (!results.length) input.removeAttribute("aria-activedescendant");     // no option to point at
 		if (!input.value.trim()) { menu.innerHTML = "<p class='fmenu-hint'>Type a name: Vostok 1, Apollo 11, Tereshkova, Shenzhou…</p>"; return; }
 		if (!results.length) { menu.innerHTML = "<p class='fmenu-hint'>Nothing found.</p>"; return; }
 		menu.innerHTML = results.map(function (r, i) {
@@ -508,6 +513,7 @@ var Filters = (function () {
 		box.hidden = true;
 		bar.classList.remove("searching");
 		input.setAttribute("aria-expanded", "false");
+		input.removeAttribute("aria-activedescendant");
 		if (openName === "search") closeMenu(false);
 	}
 	bar.querySelector(".fb-search").addEventListener("click", function (e) { e.stopPropagation(); openSearch(); });
@@ -543,6 +549,20 @@ var Filters = (function () {
 		syncBar();
 	}
 	syncBar();
+
+	// a link to another view opened in this tab changes only the address
+	window.addEventListener("hashchange", function () {
+		if ((location.hash || "").replace(/^#/, "") === toHash()) return;
+		var select = document.getElementById("DataType"), was = select.value;
+		S = blank();
+		select.value = "Missions";
+		readHash();
+		closeMenu(false);
+		syncBar();
+		// the view switch runs the page's filter() (and the switch buttons follow)
+		if (select.value !== was) select.dispatchEvent(new Event("change", { bubbles: true }));
+		else onChange();
+	});
 
 	return { init: init, matchMission: matchMission, matchAstronaut: matchAstronaut, passUnknown: passUnknown,
 	         active: active, syncLegends: syncLegends, writeHash: writeHash };

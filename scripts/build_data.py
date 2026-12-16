@@ -43,6 +43,7 @@ Everything doubtful is listed in data/audit.json.
 import csv
 import datetime as dt
 import difflib
+import functools
 import html
 import json
 import os
@@ -368,8 +369,10 @@ def habitation(name, mission, extract):
 # Wikipedia infobox parsing
 # --------------------------------------------------------------------------
 
+@functools.lru_cache(maxsize=None)     # the same article is parsed up to 3 times
 def parse_infobox(text):
-    """Parameters of an infobox, including embedded ones.
+    """Parameters of an infobox, including embedded ones (cached: callers
+    only read the dict, never change it).
 
     Many biographies use {{Infobox person}} with {{Infobox astronaut|embed=yes}}
     (and {{Infobox military person}}) nested inside a parameter; the astronaut
